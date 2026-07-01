@@ -1,0 +1,40 @@
+  jUaN   pÉrez\t\nGARCIA  
+Juan Pérez Garcia
+áLVARO   oBREGÓN
+Álvaro Obregón
+CARLOS ZULUAGA
+Carlos Zuluaga
+carlos zuluaga
+Carlos Zuluaga      
+Ana     Maria    Soto
+Ana Maria Soto
+   Sofia   
+Sofia
+  luis  
+Luis
+iÑaKi   oÑaTe
+Iñaki Oñate
+Maria\tLuisa
+Maria Luisa
+Pedro\nPicapiedra
+Pedro Picapiedra
+Pablo\r\nMarmol
+Pablo Marmol
+   
+
+\t\t  Jose  \t  Manuel  
+Jose Manuel
+mArÍa   jOsÉ
+María José
+ a   b   c 
+A B C
+jean-luc   picard
+Jean-luc Picard
+d'artagnan
+D'artagnan
+ \t  jUaN \n  pÉrez \r\n GARCIA  
+Juan Pérez Garcia
+Juan Carlos
+Juan Carlos
+luis 14
+Luis 14
